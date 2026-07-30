@@ -262,6 +262,8 @@ def main() -> int:
     # Update counts block if present
     import re as _re
 
+import utils.transport
+import utils.session
     readme_text = _re.sub(
         r"- Open templates:.*",
         f"- Open templates: {open_count}",
