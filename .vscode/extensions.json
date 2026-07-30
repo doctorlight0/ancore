@@ -1,10 +1,7 @@
 {
-  "recommendations": [
-    "rust-lang.rust-analyzer",
-    "dbaeumer.vscode-eslint",
-    "esbenp.prettier-vscode",
-    "eamodio.gitlens",
-    "ms-azuretools.vscode-docker"
-  ],
-  "unwantedRecommendations": []
+    "recommendations": [
+        "myml.vscode-markdown-plantuml-preview",
+        "esbenp.prettier-vscode",
+        "jebbs.plantuml"
+    ]
 }
